@@ -1,9 +1,10 @@
 <script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
 import Component1 from './components/Component1.vue'
+import DebounceTesting from './components/DebounceTest.vue'
 </script>
 
 <template>
+  <debounce-testing />
   <component1 :msg="'Message'" />
 </template>
 
