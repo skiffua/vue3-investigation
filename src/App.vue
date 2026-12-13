@@ -1,9 +1,11 @@
 <script setup lang="ts">
-import Component1 from './components/Component1.vue'
-import DebounceTesting from './components/DebounceTest.vue'
+import Component1 from './components/Component1.vue';
+import DebounceTesting from './components/DebounceTest.vue';
+import CSSPlayground from "./components/CSSPlayground.vue";
 </script>
 
 <template>
+  <c-s-s-playground />
   <debounce-testing />
   <component1 :msg="'Message'" />
 </template>
